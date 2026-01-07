@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Search results</title>
+  <link rel="stylesheet" href="/css/searchresults.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="nav">
+    <img src="/fotos/Frame 14.png" class="logo" alt="logo">
+
+    <ul class="menu">
+      <li>Home</li>
+      <li>Discover</li>
+      <li>Activities</li>
+      <li>About</li>
+      <li>Contact</li>
+    </ul>
+
+    <div class="icons">
+      <span>🌙</span>
+      <img src="/fotos/Ellipse 3.png" class="avatar">
+    </div>
+  </div>
+
+  <div class="search-bar">
+    <input value="Melbourne">
+    <input value="Mar 18, 2022">
+    <input value="March 20, 2022">
+    <input value="2 adult, 1 room">
+    <button>Search</button>
+  </div>
+</header>
+
+<main class="layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="box">
+      <h4>Search by property name</h4>
+      <div class="search-input">
+        <input placeholder="eg. Beach westpalm">
+      </div>
+    </div>
+
+    <h5>Filter by</h5>
+
+    <div class="box budget-box">
+  <h4 class="box-title">Your budget per day</h4>
+
+  <label class="budget-row">
+    <input type="checkbox">
+    <span>$ 0 - $ 200</span>
+    <span class="count">200</span>
+  </label>
+
+  <label class="budget-row">
+    <input type="checkbox">
+    <span>$ 200 - $ 500</span>
+    <span class="count">100</span>
+  </label>
+
+  <label class="budget-row">
+    <input type="checkbox">
+    <span>$ 500 - $ 1,000</span>
+    <span class="count">15</span>
+  </label>
+
+  <label class="budget-row">
+    <input type="checkbox">
+    <span>$ 1,000 - $ 2,000</span>
+    <span class="count">12</span>
+  </label>
+
+  <label class="budget-row">
+    <input type="checkbox">
+    <span>$ 2,000 - $ 5,000</span>
+    <span class="count">230</span>
+  </label>
+
+  <div class="budget-toggle">
+    <span>Set your own budget</span>
+    <label class="switch">
+      <input type="checkbox">
+      <span class="slider"></span>
+    </label>
+  </div>
+</div>
+
+    <div class="box rating-box">
+  <h4 class="box-title">Rating</h4>
+
+  <p class="rating-text">Show only ratings more than</p>
+
+  <div class="rating-buttons">
+    <button>1 <span>★</span></button>
+    <button>2 <span>★</span></button>
+    <button>3 <span>★</span></button>
+    <button>4 <span>★</span></button>
+    <button>5 <span>★</span></button>
+  </div>
+</div>
+
+<div class="box">
+  <h4 class="box-title">Popular Filters</h4>
+
+  <label class="filter-row">
+    <input type="checkbox">
+    <span>Free cancellation</span>
+    <span class="count">200</span>
+  </label>
+
+  <label class="filter-row">
+    <input type="checkbox">
+    <span>Spa</span>
+    <span class="count">100</span>
+  </label>
+
+  <label class="filter-row">
+    <input type="checkbox">
+    <span>Beach front</span>
+    <span class="count">15</span>
+  </label>
+
+  <label class="filter-row">
+    <input type="checkbox">
+    <span>Hot tub/ jacuzzi</span>
+    <span class="count">12</span>
+  </label>
+
+  <label class="filter-row">
+    <input type="checkbox">
+    <span>Book without credit card</span>
+    <span class="count">230</span>
+  </label>
+
+  <label class="filter-row">
+    <input type="checkbox">
+    <span>No prepayment</span>
+    <span class="count">12</span>
+  </label>
+</div>
+
+<!-- Activities -->
+<div class="box">
+  <h4 class="box-title">Activities</h4>
+
+  <label class="filter-row">
+    <input type="checkbox">
+    <span>Fishing</span>
+    <span class="count">200</span>
+  </label>
+
+  <label class="filter-row">
+    <input type="checkbox">
+    <span>Hiking</span>
+    <span class="count">100</span>
+  </label>
+
+  <label class="filter-row">
+    <input type="checkbox">
+    <span>Beach</span>
+    <span class="count">15</span>
+  </label>
+
+  <label class="filter-row">
+    <input type="checkbox">
+    <span>Cycling</span>
+    <span class="count">12</span>
+  </label>
+
+  <label class="filter-row">
+    <input type="checkbox">
+    <span>Sauna</span>
+    <span class="count">230</span>
+  </label>
+
+  <label class="filter-row">
+    <input type="checkbox">
+    <span>Night lights</span>
+    <span class="count">12</span>
+  </label>
+</div>
+  </aside>
+
+  <!-- RESULTS -->
+  <section class="results">
+
+    <h2>Melbourne : 2,582 search results found</h2>
+
+    <div class="top-controls">
+      <div class="tabs">
+        <button class="active">Our top picks</button>
+        <button>Hotel and apartments</button>
+        <button>Residence</button>
+        <button>Resort</button>
+        <button>Shared Space</button>
+      </div>
+
+      <div class="sort-box">
+  <span class="sort-label">Sort by</span>
+  <select class="sort-select">
+    <option>Recommended</option>
+    <option>Price: low to high</option>
+    <option>Price: high to low</option>
+    <option>Rating</option>
+  </select>
+</div>
+    </div>
+
+    <!-- CARD -->
+    <article class="hotel-card">
+      <img src="/fotos/Lak.png" class="hotel-img">
+
+      <div class="hotel-info">
+        <h3><a href="/html/productdetail.html">Lakeside Motel Warefront</a></h3>
+        <p class="rating">★★★★★ <span>4.5 (1200 Reviews)</span></p>
+
+        <p class="desc">
+          Live a little and celebrate with champagne<br>
+          <small>
+            Reats include a glass of French champagne, parking and a late
+            checkout. Gym included. Flexible cancellation applies
+          </small>
+        </p>
+
+        <button class="availability">See availability</button>
+      </div>
+
+      <div class="hotel-price">
+        <span class="badge red">Book now and receive 15% off</span>
+        <span class="badge green">5% off</span>
+
+        <p class="room">1 room 2 days</p>
+
+        <p class="old">$150</p>
+        <p class="price">$130</p>
+
+        <small>Includes taxes and fees</small>
+      </div>
+    </article>
+
+    <!-- CARD 2 -->
+    <article class="hotel-card">
+      <img src="/fotos/Jul.png" class="hotel-img">
+
+      <div class="hotel-info">
+        <h3>Julia Dens Resort</h3>
+        <p class="rating">★★★★★ <span>4.5 (1200 Reviews)</span></p>
+
+        <p class="desc">
+          Live a little and celebrate with champagne<br>
+          <small>
+            Reats include a glass of French champagne, parking and a late
+            checkout. Gym included. Flexible cancellation applies
+          </small>
+        </p>
+
+        <button class="availability">See availability</button>
+      </div>
+
+      <div class="hotel-price">
+        <p class="room">1 room 2 days</p>
+        <p class="price">$240</p>
+        <small>Includes taxes and fees</small>
+      </div>
+    </article>
+    <article class="hotel-card">
+  <img src="/fotos/Agh.png" class="hotel-img" alt="Hotel">
+
+  <div class="hotel-info">
+    <h3>Aghnim Scepter Hotel</h3>
+    <p class="rating-line">★★★★★ <span>4.5 (1200 Reviews)</span></p>
+
+    <p class="desc">
+      Live a little and celebrate with champagne<br>
+      <small>
+        Reats include a glass of French champagne, parking and a late checkout.
+        Gym included. Flexible cancellation applies
+      </small>
+    </p>
+
+    <button class="availability">See availability</button>
+  </div>
+
+  <div class="hotel-price">
+    <span class="badge orange">Receive 30% discount on a restaurant</span>
+    <p class="room">1 room 2 days</p>
+    <p class="price">$300</p>
+    <small>Includes taxes and fees</small>
+  </div>
+</article>
+
+<!-- Marineford Hotel -->
+<article class="hotel-card">
+  <img src="/fotos/Mar.png" class="hotel-img" alt="Hotel">
+
+  <div class="hotel-info">
+    <h3>Marineford Hotel</h3>
+    <p class="rating-line">★★★★★ <span>4.5 (1200 Reviews)</span></p>
+
+    <p class="desc">
+      Live a little and celebrate with champagne<br>
+      <small>
+        Reats include a glass of French champagne, parking and a late checkout.
+        Gym included. Flexible cancellation applies
+      </small>
+    </p>
+
+    <button class="availability">See availability</button>
+  </div>
+
+  <div class="hotel-price">
+    <p class="room">1 room 2 days</p>
+    <p class="price">$120</p>
+    <small>Includes taxes and fees</small>
+  </div>
+</article>
+
+<!-- Shanghai Open House -->
+<article class="hotel-card">
+  <img src="/fotos/Sha.png" class="hotel-img" alt="Hotel">
+
+  <div class="hotel-info">
+    <h3>Shanghai Open House</h3>
+    <p class="rating-line">★★★★★ <span>4.5 (1200 Reviews)</span></p>
+
+    <p class="desc">
+      Live a little and celebrate with champagne<br>
+      <small>
+        Reats include a glass of French champagne, parking and a late checkout.
+        Gym included. Flexible cancellation applies
+      </small>
+    </p>
+
+    <button class="availability">See availability</button>
+  </div>
+
+  <div class="hotel-price">
+    <p class="room">1 room 2 days</p>
+    <p class="price">$145</p>
+    <small>Includes taxes and fees</small>
+  </div>
+</article>
+
+<!-- Ocean Waves Resort -->
+<article class="hotel-card">
+  <img src="/fotos/Oce.png" class="hotel-img" alt="Hotel">
+
+  <div class="hotel-info">
+    <h3>Ocean Waves Resort</h3>
+    <p class="rating-line">★★★★★ <span>4.5 (1200 Reviews)</span></p>
+
+    <p class="desc">
+      Live a little and celebrate with champagne<br>
+      <small>
+        Reats include a glass of French champagne, parking and a late checkout.
+        Gym included. Flexible cancellation applies
+      </small>
+    </p>
+
+    <button class="availability">See availability</button>
+  </div>
+
+  <div class="hotel-price">
+    <p class="room">1 room 2 days</p>
+    <p class="price">$310</p>
+    <small>Includes taxes and fees</small>
+  </div>
+</article>
+
+<!-- Card "vacía" (solo imagen) -->
+<article class="hotel-card">
+  <img src="/fotos/Vacio.png" class="hotel-img" alt="Hotel">
+  <div class="hotel-info"></div>
+  <div class="hotel-price"></div>
+</article>
+
+<!-- Lakeside Motel Warefront (badge 15% off + precio) -->
+<article class="hotel-card">
+  <img src="/fotos/Lake.png" class="hotel-img" alt="Hotel">
+
+  <div class="hotel-info">
+    <h3>Lakeside Motel Warefront</h3>
+    <p class="rating-line">★★★★★ <span>4.5 (1200 Reviews)</span></p>
+
+    <p class="desc">
+      Live a little and celebrate with champagne<br>
+      <small>
+        Reats include a glass of French champagne, parking and a late checkout.
+        Gym included. Flexible cancellation applies
+      </small>
+    </p>
+
+    <button class="availability">See availability</button>
+  </div>
+
+  <div class="hotel-price">
+    <span class="badge green">15% off</span>
+    <p class="room">1 room 2 days</p>
+    <p class="price">$300</p>
+    <small>Includes taxes and fees</small>
+  </div>
+</article>
+
+<!-- Load more results -->
+<div class="load-more-wrap">
+  <button class="load-more">Load more results</button>
+</div>
+
+    
+
+  </section>
+  
+</main>
+<div class="covid-notice">
+  <span class="covid-icon">⚠️</span>
+  <span>
+    Check the latest COVID-19 restrictions before you travel.
+    <a href="#">Learn more</a>
+  </span>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-content">
+
+    <!-- BRAND -->
+    <div class="footer-brand">
+      <img src="logo.png" alt="my Dream Place">
+      <p>Your next goto companion for travel</p>
+    </div>
+
+    <!-- COMPANY -->
+    <div class="footer-col">
+      <h5>Company</h5>
+      <a href="#">About</a>
+      <a href="#">Jobs</a>
+      <a href="#">Newsroom</a>
+      <a href="#">Advertising</a>
+      <a href="#">Contact us</a>
+    </div>
+
+    <!-- EXPLORE -->
+    <div class="footer-col">
+      <h5>Explore</h5>
+      <a href="#">Australia</a>
+      <a href="#">New Zealand</a>
+      <a href="#">United States America (USA)</a>
+      <a href="#">Greece</a>
+      <a href="#">Maldives</a>
+      <a href="#">Singapore</a>
+      <a href="#" class="see-more">See more</a>
+    </div>
+
+    <!-- TERMS -->
+    <div class="footer-col">
+      <h5>Terms and Policies</h5>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of use</a>
+      <a href="#">Accessibility</a>
+      <a href="#">Reward system policy</a>
+    </div>
+
+    <!-- HELP -->
+    <div class="footer-col">
+      <h5>Help</h5>
+      <a href="#">Support</a>
+      <a href="#">Cancel your bookings</a>
+      <a href="#">Use Coupon</a>
+      <a href="#">Refund Policies</a>
+      <a href="#">International Travel Documents</a>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>

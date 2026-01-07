@@ -1,0 +1,542 @@
+
+.main-header {
+  max-width: 1200px;
+  margin: 15px auto 30px auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+}
+
+.logo-icon {
+  font-size: 18px;
+  color: #2563eb; /* azul */
+}
+
+.logo-text {
+  color: #111827;
+}
+
+/* Links de navegación */
+.nav-links {
+  display: flex;
+  gap: 40px;
+  font-size: 14px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #4b5563;
+}
+
+.nav-links a:hover {
+  color: #111827;
+}
+
+/* Botones derecha */
+.header-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+/* Register: borde azul, texto azul, fondo blanco */
+.btn-outline {
+  border-color: #2563eb;
+  background: #ffffff;
+  color: #2563eb;
+}
+
+/* Sign In: fondo azul, texto blanco */
+.btn-primary {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.btn-primary:hover {
+  background: #1e4ecf;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.hero-img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* ====== TEXTO EN EL HERO ====== */
+.hero-content {
+  position: absolute;
+  top: 25%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  color: white;
+  width: 80%;
+}
+
+.hero-content h1 {
+  font-size: 35px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* ====== SEARCH BOX ====== */
+.search-box {
+  position: absolute;
+  bottom: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  padding: 15px;
+  display: flex;
+  gap: 10px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+}
+
+.search-box input {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  width: 160px;
+  font-size: 14px;
+}
+
+.search-box button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.search-box button:hover {
+  background: #1e4ecf;
+}
+
+.covid-alert {
+  max-width: 1200px;
+  margin: 20px auto;
+  background: #fef3c7;
+  color: #92400e;
+  padding: 14px 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.covid-alert a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.alert-icon {
+  font-size: 18px;
+}
+
+/* ====== DESTINOS ====== */
+.destinations {
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.destinations h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.dest-subtitle {
+  font-size: 15px;
+  color: #4b5563;
+  margin-bottom: 35px;
+}
+
+/* GRID DE TARJETAS */
+.dest-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.dest-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  width: 100%;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.dest-card:hover {
+  transform: translateY(-4px);
+}
+
+.dest-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.dest-card h3 {
+  font-size: 18px;
+  margin: 10px 12px 2px 12px;
+  color: #111827;
+}
+
+.dest-card span {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0 12px 12px 12px;
+  display: block;
+}
+
+.inspiration {
+  max-width: 1200px;
+  margin: 40px auto 60px auto;
+}
+
+.inspiration h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 18px;
+}
+
+/* GRID DE 3 CARDS */
+.inspiration-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.insp-card {
+  position: relative;
+  flex: 1;
+  height: 230px;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* Imagen de fondo */
+.insp-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Degradado oscuro encima de la imagen */
+.insp-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.65), rgba(0,0,0,0.15));
+}
+
+/* Texto abajo a la izquierda */
+.insp-content {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  color: #ffffff;
+  z-index: 1;
+}
+
+.insp-content h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.insp-content p {
+  font-size: 13px;
+  line-height: 1.4;
+  opacity: 0.9;
+}
+
+.popular-hotels {
+  max-width: 1200px;
+  margin: 40px auto 60px auto;
+}
+
+.popular-hotels h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.hotels-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  align-items: start;
+  position: relative;
+}
+
+/* Cards */
+.hotel-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.hotel-card:hover {
+  transform: translateY(-4px);
+}
+
+.hotel-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.hotel-card h3 {
+  font-size: 16px;
+  margin: 10px 10px 4px 10px;
+  color: #111827;
+  font-weight: 600;
+}
+
+.hotel-card span {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0 10px 12px 10px;
+  display: block;
+}
+
+
+.divider {
+  width: 1px;
+  background-image: linear-gradient(
+    to bottom,
+    #9ca3af 20%,
+    rgba(255, 255, 255, 0) 0%
+  );
+  background-size: 1px 12px;
+  background-repeat: repeat-y;
+  margin: 0 auto;
+}
+ .app-banner {
+  position: relative;
+  height: 280px;
+  margin: 40px 0;           /* laterales ya los pone el body */
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* fondo playa */
+.app-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scaleX(-1);    /* espejo para que arena quede a la derecha */
+}
+
+/* degradado oscuro a la izquierda para el texto */
+.app-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.55),
+    rgba(0, 0, 0, 0.25),
+    rgba(0, 0, 0, 0)
+  );
+  z-index: 1;
+}
+
+/* contenido del banner */
+.app-banner-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 70px;
+}
+
+/* texto del banner */
+.app-text {
+  max-width: 480px;
+  color: #ffffff;
+}
+
+.app-text h2 {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 16px;
+}
+
+.app-btn {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.app-btn:hover {
+  background: #1e4ecf;
+}
+
+/* móvil (PNG recortado) */
+.phone-img {
+  position: absolute;
+  right: 80px;
+  top: -110px;
+  height: 360px;
+  width: auto;
+  transform: rotate(-11deg);
+  object-fit: contain;
+  z-index: 3;
+}
+
+/* ====== FOOTER ====== */
+
+.site-footer {
+  background: #ffffff;
+  padding-top: 60px;
+  margin-top: 40px;
+}
+
+/* parte superior: título + link */
+.footer-top {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.footer-top h2 {
+  font-size: 26px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.footer-link-big {
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.footer-link-big:hover {
+  text-decoration: underline;
+}
+
+/* columnas centrales */
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  margin-bottom: 50px;
+}
+
+/* bloque marca izquierda */
+.footer-brand {
+  max-width: 220px;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.footer-logo-icon {
+  color: #2563eb;
+  font-size: 20px;
+}
+
+.footer-logo-text {
+  font-weight: 600;
+  color: #111827;
+}
+
+/* columnas normales de enlaces */
+.footer-column h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+.footer-column a {
+  display: block;
+  font-size: 14px;
+  color: #4b5563;
+  text-decoration: none;
+  margin-bottom: 6px;
+}
+
+.footer-column a:hover {
+  color: #111827;
+}
+
+.footer-column .see-more {
+  color: #2563eb;
+}
+
+/* franja gris inferior */
+.footer-bottom {
+  border-top: 1px solid #e5e7eb;
+  background: #f3f4f6;
+  padding: 12px 0;
+  margin-top: 10px;
+}
+
+.footer-bottom span {
+  display: block;
+  text-align: center;
+  font-size: 13px;
+  color: #6b7280;
+}

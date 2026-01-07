@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/productdetail.css">
+</head>
+<body>
+    <header class="site-header">
+  <div class="header-inner">
+
+    <!-- Logo (imagen con avión + texto dentro) -->
+    <img src="/fotos/Frame 14.png" alt="my Dream Place" class="header-logo">
+
+    <!-- Menú centrado -->
+    <nav class="header-nav">
+      <a href="#" class="nav-link">Home</a>
+      <a href="#" class="nav-link">Discover</a>
+      <a href="#" class="nav-link">Activities</a>
+      <a href="#" class="nav-link">About</a>
+      <a href="#" class="nav-link">Contact</a>
+    </nav>
+
+    <!-- Iconos derecha -->
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="theme">
+        🌙
+      </button>
+      <img src="/fotos/Ellipse 3.png" alt="User" class="header-avatar">
+    </div>
+
+  </div>
+</header>
+<section class="gallery">
+  <!-- Imagen grande izquierda -->
+  <img src="/fotos/grande.png" alt="Main photo" class="gallery-main">
+
+  <!-- Columna derecha (2 imágenes) -->
+  <div class="gallery-side">
+    <img src="/fotos/peque1.png" alt="Top photo" class="gallery-small">
+    <img src="/fotos/peque2.png" alt="Bottom photo" class="gallery-small">
+  </div>
+</section>
+<div class="details-tabs">
+  <button class="tab active">Overview</button>
+  <button class="tab">Rooms</button>
+  <button class="tab">Guest Reviews</button>
+</div>
+
+<section class="details">
+  <!-- LEFT -->
+  <div class="details-left">
+    <h1 class="hotel-title">Lakeside Motel Warefront</h1>
+
+    <div class="hotel-meta">
+      <span class="stars">★★★★★</span>
+      <span class="meta-text">4.5 (1200 Reviews)</span>
+    </div>
+
+    <div class="hotel-location">
+      <span class="pin">📍</span>
+      <span>Lorem ipsum road, Tantrum-2322, Melbourne, Australia</span>
+    </div>
+
+    <div class="overview-card">
+      <h3 class="card-title">Overview</h3>
+
+      <p class="p">
+        Featuring free WiFi throughout the property, Lakeside Motel Warefront offers accommodations in Lakes Entrance, 19 mi from Bairnsdale. Free private parking is available on site.
+      </p>
+
+      <p class="p">
+        Each room at this motel is air conditioned and comes with a flat-screen TV. You will find a kettle, toaster and a microwave in the room. Each room is fitted with a private bathroom. Guests have access to barbecue facilities and a lovely large lawn area. Metung is 6.8 mi from Lakeside Motel Warefront, while Paynesville is 14 mi from the property.
+      </p>
+
+      <p class="p">
+        Couples in particular like the location — they rated it 9.2 for a two-person trip.
+      </p>
+
+      <hr class="divider-line">
+
+      <h4 class="subhead">Top facilities</h4>
+
+      <div class="facilities">
+        <div class="facility"><span class="ico">📶</span> Free wifi</div>
+        <div class="facility"><span class="ico">❄️</span> Air Conditioning</div>
+        <div class="facility"><span class="ico">🅿️</span> Parking available</div>
+
+        <div class="facility"><span class="ico">🏢</span> Business Services</div>
+        <div class="facility"><span class="ico">🏊</span> Swimming pool</div>
+        <div class="facility"><span class="ico">👍</span> Top rated in area</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <aside class="details-right">
+    <div class="map-box">
+      <!-- Si quieres luego lo cambiamos por iframe real -->
+      <img src="/fotos/mapa.png" alt="Map" class="map-img">
+    </div>
+
+    <div class="explore">
+      <h4 class="subhead">Explore the area</h4>
+
+      <div class="poi">
+        <span class="poi-left">✈️ Hotel Pelsenevya</span>
+        <span class="poi-right">2 min drive</span>
+      </div>
+
+      <div class="poi">
+        <span class="poi-left">📍 Travis Bakery store house</span>
+        <span class="poi-right">10 min drive</span>
+      </div>
+
+      <div class="poi">
+        <span class="poi-left">📍 Olivia Johnson Garden</span>
+        <span class="poi-right">15 min drive</span>
+      </div>
+
+      <div class="poi">
+        <span class="poi-left">📍 Norman Opera Circus</span>
+        <span class="poi-right">18 min drive</span>
+      </div>
+
+      <div class="poi">
+        <span class="poi-left">📍 Rockdeset hotel</span>
+        <span class="poi-right">32 min drive</span>
+      </div>
+    </div>
+  </aside>
+</section>
+
+<section class="rooms">
+  <h2 class="rooms-title">Available rooms</h2>
+
+  <!-- Search bar -->
+  <div class="rooms-search">
+    <div class="rooms-field">
+      <span class="rooms-ico">📅</span>
+      <input value="Mar 18, 2022" />
+    </div>
+
+    <div class="rooms-field">
+      <span class="rooms-ico">📅</span>
+      <input value="March 20, 2022" />
+    </div>
+
+    <div class="rooms-field">
+      <span class="rooms-ico">👤</span>
+      <input value="2 adult, 1 room" />
+    </div>
+
+    <button class="rooms-check">Check Availability</button>
+  </div>
+
+  <!-- Cards -->
+  <div class="rooms-grid">
+
+    <!-- Promo -->
+    <article class="promo-card">
+      <img src="/fotos/promo.PNG" alt="promo" class="promo-img">
+    </article>
+
+    <!-- Room card 1 -->
+    <article class="room-card">
+      <img src="/fotos/sta1.png" class="room-img" alt="room">
+
+      <div class="room-body">
+        <h3 class="room-name">Standard twin ben, Multiple beds</h3>
+
+        <div class="room-feats">
+          <div class="feat"><span>📐</span> 300 sq ft</div>
+          <div class="feat"><span>👥</span> Sleeps 3</div>
+          <div class="feat"><span>🛏️</span> 1 double bed and 1 twin bed</div>
+        </div>
+
+        <button class="reserve-btn"><a href="/html/checkout.html">Reserve suite</a></button>
+      </div>
+    </article>
+
+    <!-- Room card 2 -->
+    <article class="room-card">
+      <img src="/fotos/sta2.png" class="room-img" alt="room">
+
+      <div class="room-body">
+        <h3 class="room-name">Standard twin ben, 1 Queen bed</h3>
+
+        <div class="room-feats">
+          <div class="feat"><span>📐</span> 300 sq ft</div>
+          <div class="feat"><span>👥</span> Sleeps 3</div>
+          <div class="feat"><span>🛏️</span> 1 double bed and 1 twin bed</div>
+        </div>
+
+        <button class="reserve-btn"><a href="/html/checkout.html">Reserve suite</a></button>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<div class="covid-notice">
+  <span class="covid-icon">⚠️</span>
+  <span>
+    Check the latest COVID-19 restrictions before you travel.
+    <a href="#">Learn more</a>
+  </span>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-content">
+
+    <div class="footer-brand">
+      <img src="/fotos/avion.PNG" alt="my Dream Place">
+      <p>Your next goto companion for travel</p>
+    </div>
+
+    <div class="footer-col">
+      <h5>Company</h5>
+      <a href="#">About</a>
+      <a href="#">Jobs</a>
+      <a href="#">Newsroom</a>
+      <a href="#">Advertising</a>
+      <a href="#">Contact us</a>
+    </div>
+
+    <div class="footer-col">
+      <h5>Explore</h5>
+      <a href="#">Australia</a>
+      <a href="#">New Zealand</a>
+      <a href="#">United States America (USA)</a>
+      <a href="#">Greece</a>
+      <a href="#">Maldives</a>
+      <a href="#">Singapore</a>
+      <a href="#" class="see-more">See more</a>
+    </div>
+
+    <div class="footer-col">
+      <h5>Terms and Policies</h5>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of use</a>
+      <a href="#">Accessibility</a>
+      <a href="#">Reward system policy</a>
+    </div>
+
+    <div class="footer-col">
+      <h5>Help</h5>
+      <a href="#">Support</a>
+      <a href="#">Cancel your bookings</a>
+      <a href="#">Use Coupon</a>
+      <a href="#">Refund Policies</a>
+      <a href="#">International Travel Documents</a>
+    </div>
+
+  </div>
+</footer>
+</body>
+</html>

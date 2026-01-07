@@ -1,0 +1,199 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #111;
+}
+
+/* HEADER */
+.topbar{
+  padding: 24px 32px;
+}
+
+.logo{
+  display:block;
+  height: 20px;      /* ajusta si tu logo es más alto */
+  width: auto;
+}
+
+/* CENTER */
+.wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 48px;
+}
+
+.form {
+    width: 320px;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 32px;
+}
+
+.title2 {
+    text-align: center;
+    
+    
+    margin-bottom: 32px;
+}
+
+/* LABELS & INPUTS */
+label {
+    font-size: 12px;
+    color: #333;
+    display: block;
+    margin-bottom: 6px;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    height: 38px;
+    padding: 0 12px;
+    background: #f2f2f2;
+    border: none;
+    border-radius: 6px;
+    margin-bottom: 18px;
+}
+
+/* PASSWORD */
+.password {
+    position: relative;
+}
+
+.eye {
+    position: absolute;
+    right: 12px;
+    top: 11px;
+    width: 16px;
+    opacity: 0.6;
+}
+
+/* ROW */
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #444;
+}
+
+.link {
+    font-size: 12px;
+    color: #2f80ed;
+    text-decoration: none;
+}
+
+/* BUTTONS */
+.btn {
+    width: 100%;
+    height: 40px;
+    border-radius: 6px;
+    border: none;
+    font-size: 13px;
+    cursor: pointer;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.email {
+    background: #2f80ed;
+    color: #fff;
+}
+
+.google {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+}
+
+.google img {
+    width: 16px;
+}
+
+.facebook {
+    background: #3b5998;
+    color: #fff;
+}
+
+.facebook img {
+    width: 16px;
+}
+
+/* SEPARATOR */
+.separator {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    color: #999;
+    margin: 18px 0;
+}
+
+.separator::before,
+.separator::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #e0e0e0;
+}
+
+/* REGISTER */
+.register {
+    text-align: center;
+    font-size: 12px;
+    color: #444;
+    margin-top: 18px;
+}
+
+.register a {
+    color: #2f80ed;
+    text-decoration: none;
+}
+
+.inbox-image{
+  width: 210px;
+  height: 210px;
+  margin: 0 auto 20px;
+  background: #fff4c9;
+  border-radius: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.inbox-image img{
+  width: 150px;
+  height: auto;
+  display: block;
+}
+
+.app-banner-img{
+  
+  display: flex;
+  justify-content: center;
+  height: 4000px;
+  width: 4000px;
+}
+
+
